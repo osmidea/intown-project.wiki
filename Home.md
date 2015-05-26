@@ -1,13 +1,8 @@
 
 # inTown Project | A _Civil_ Networking Platform
 
-> _"...ask not what your country can do for you,_    
-_ask what you can do for your country."_ - John F. Kennedy
+## The Situation
 
-## The Vision
+The year is 2015. The rampant popularity of the internet has given rise to a technological world more connected and self-aware than ever before. People are able to communicate instantaneously from anywhere in the world. In science and technology, humanity is at its highest point in history and continuing to push ever higher!
 
-enter vision here
-
-## The Solution
-
-
+Yet, for all its promise, technological progress has not produced solutions to some of our most fundamental problems.
